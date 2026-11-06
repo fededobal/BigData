@@ -1,0 +1,11 @@
+from pyspark import SparkContext
+sc = SparkContext("local", "MyProgram")
+clientes = sc.textFile("Clientes")
+clientes = clientes.map(lambda line: line.split("\t"))
+clientes = clientes.map(lambda t: (int(t[0]), t[1] + " " + t[2], int(t[3]), t[4], t[5]))
+clienITA = clientes.filter(lambda t: t[4] == "ITA")
+clienMayores = clientes.filter(lambda t: int(t[3][0:4]) < 1960)
+cliens = clienITA.union(clienMayores)
+cliens = cliens.distinct()
+cliens = cliens.map(lambda t: (t[1], t[2]))
+print(cliens.collect())
