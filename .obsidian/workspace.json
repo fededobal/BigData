@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "7994f4470f7f9ae0",
+        "id": "4ec463f0452f7500",
         "type": "tabs",
         "children": [
           {
-            "id": "d86500fcf154a658",
+            "id": "53c11f14e339e3b9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Teorías/4- Iterativos y parametrización.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "4- Iterativos y parametrización"
             }
           }
         ]
@@ -181,8 +185,17 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "2dde6671d1ca04d0",
+  "active": "53c11f14e339e3b9",
   "lastOpenFiles": [
+    "Pasted image 20260908141915.png",
+    "Teorías/3- Múltiples jobs.md",
+    "Teorías/2- Combiners.md",
+    "Teorías/1- Paradigma MapReduce.md",
+    "Teorías/4- Iterativos y parametrización.md",
+    "Sin título.canvas",
+    "Teorías/0- Conceptos de Big Data.md",
+    "README.md",
+    "Teorías/1- Ecosistema Hadoop.md",
     "Emulador/data/output/wordcount/output.txt",
     "Emulador/data/output/top20/output.txt",
     "Emulador/data/output/punto5F/output.txt",
@@ -193,11 +206,8 @@
     "Emulador/data/output/punto5A/output.txt",
     "Emulador/data/output/punto4/output.txt",
     "Emulador/data/output/ejemploLogsTeoria_tiempos/output.txt",
-    "Emulador/data/output/ejemploLogsTeoria/output.txt",
     "Emulador/README.md",
     "PruebaEmulador/README.md",
-    "Teorías/3- Combiners.md",
-    "Teorías/4- Múltiples jobs.md",
     "Teorías/Imagenes/mapreduce_interfaces.png",
     "Teorías/Imagenes/Pasted image 20260901144829.png",
     "Teorías/Imagenes/Pasted image 20260901144706.png",
@@ -208,9 +218,6 @@
     "Teorías/Imagenes/Pasted image 20260825151116.png",
     "Teorías/Imagenes/Pasted image 20260825145926.png",
     "Teorías/Imagenes/Pasted image 20260825141814.png",
-    "Teorías/2- Paradigma MapReduce.md",
-    "Teorías/0- Conceptos de Big Data.md",
-    "Teorías/1- Ecosistema Hadoop.md",
     "Prácticas/Práctica 1.md"
   ]
 }
