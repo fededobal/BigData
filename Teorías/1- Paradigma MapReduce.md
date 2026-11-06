@@ -42,7 +42,7 @@ promedio = acum / n
 - Shuffle y Sort son internas a la ejecución del job.
 # Tareas Map y Reduce
 Las tareas de map y reduce trabajan con el concepto de <clave, valor>.
-![[Pasted image 20260825145926.png]]
+![Pasted image 20260825145926](<Imagenes/Pasted image 20260825145926.png>)
 ## Entrada de datos
 MapReduce se alimenta de uno o más archivos.
 - Texto plano: cada línea del archivo es un dato a procesar.

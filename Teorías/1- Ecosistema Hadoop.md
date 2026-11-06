@@ -11,7 +11,9 @@
 - Idea *escriba una sola vez y lea muchas*.
 	- Cada lectura la hace de manera completa, de inicio a fin.
 - No permite lectura aleatoria.
-## Componentes![[Pasted image 20260825141814.png|631]]
+## Componentes
+
+![Pasted image 20260825141814|631](<Imagenes/Pasted image 20260825141814.png>)
 ## HDFS
 - Todos los archivos se dividen en bloques del miEn Hadoop la administración de los procesos que
 se ejecutan en el cluster la lleva a cabo un

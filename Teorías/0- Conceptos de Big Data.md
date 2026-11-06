@@ -14,7 +14,7 @@ Big Data como:
 	- Peso: +13.500.000 toneladas (≈135 portaaviones)
 	- Altura: +450.000 Km (≈35.5 planetas Tierra; ≈3.2 planetas Júpiter)
 
-![[Pasted image 20260818143444.png]]
+![Pasted image 20260818143444](<../Imagenes/Pasted image 20260818143444.png>)
 
 # Cómo determinar qué es Big Data y qué no
 - No es fácil determinar el límite entre un problema de Big Data del que no lo es.
@@ -26,14 +26,14 @@ Big Data como:
 En AWS, un cluster de 4 instancias con
 - 2 vCPU con 4 GB de RAM
 - 1 TB de almacenamiento
-![[Pasted image 20260818144451.png]]
+![Pasted image 20260818144451](<../Imagenes/Pasted image 20260818144451.png>)
 
 478.51 x 12 meses = U$D 5742.12
 ## No cloud
 - 4 CPU
 - 4GB de RAM
 - 1 TB
-![[Pasted image 20260818144602.png]]
+![Pasted image 20260818144602](<../Imagenes/Pasted image 20260818144602.png>)
 
 (501.11+45.99) * 4 = U$D 2188.4
 
@@ -117,4 +117,4 @@ Big Data no es una sino varias tecnologías útiles para hacer más fácil el tr
 Se necesita hardware y software específico.
 - Clusters, sistemas distribuidos, etc.
 - Cloud computing
-![[Pasted image 20260818151652.png]]
+![Pasted image 20260818151652](<../Imagenes/Pasted image 20260818151652.png>)
