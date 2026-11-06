@@ -12,9 +12,9 @@ def fmap(key, value, context):
 
 def fred(key, values, context):
     lista = []
-    for v in values:
-        bisect.insort(lista, v, key=lambda x: x[1])
-    top = lista[-20:][::-1]
+    for palabra, cuenta in values:
+        bisect.insort(lista, (cuenta, palabra))
+    top = [(p, c) for c, p in lista[-20:][::-1]]
     context.write("TOP 20:", "\n" + "".join(f"{p} {c}\n" for p, c in top))
 
 
