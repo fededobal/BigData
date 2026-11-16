@@ -1,6 +1,6 @@
 # PruebaEmulador
 
-Práctica de Big Data sobre el emulador MapReduce de la cátedra (`MRE.py`).
+Práctica 1 de Big Data resuelta sobre el emulador MapReduce de la cátedra (`MRE.py`).
 
 ## Cómo correr
 
@@ -10,7 +10,7 @@ Práctica de Big Data sobre el emulador MapReduce de la cátedra (`MRE.py`).
 ./.venv/bin/python main.py --lista    # qué puntos hay
 ```
 
-Cada punto deja su resultado en `data/output/<punto>/output.txt`.
+Requiere un entorno virtual en `.venv/` (no está versionado). Cada punto deja su resultado en `data/output/<punto>/output.txt`.
 
 ## Estructura
 
@@ -19,13 +19,13 @@ main.py            CLI: elige qué puntos correr
 MRE.py             emulador de la cátedra (no se toca)
 ejercicios/
   __init__.py      registro de puntos (MODULOS)
-  comun.py         rutas + helper correr() que arma el Job
   wordcount.py     un módulo por punto: fmap, fred y run()
   top20.py
   punto4.py
   punto5A.py ... punto5F.py
+  ejemploLogsTeoria.py
 data/
-  input/           libros/, encuesta/, inversionistas/
+  input/           libros/, encuesta/, inversionistas/, logs_paginas/
   output/          una carpeta por punto
 ```
 
