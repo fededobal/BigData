@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Teorías/4- Iterativos y parametrización.md",
+                "file": "Teorías/Apuntes/4- Iterativos y parametrización.md",
                 "mode": "source",
                 "source": false
               },
@@ -191,7 +191,7 @@
     "Teorías/3- Múltiples jobs.md",
     "Teorías/2- Combiners.md",
     "Teorías/1- Paradigma MapReduce.md",
-    "Teorías/4- Iterativos y parametrización.md",
+    "Teorías/Apuntes/4- Iterativos y parametrización.md",
     "Sin título.canvas",
     "Teorías/0- Conceptos de Big Data.md",
     "README.md",

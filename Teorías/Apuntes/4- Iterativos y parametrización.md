@@ -16,7 +16,7 @@ Se inicia con un valor arbitrario para cada incógnita. Ejemplo: (X0 = 1; Y0 = 2
 - Xi+1 = 8,5; Yi+1 = -3,6; Zi+1 = 2,5
 - Xi+2 = -8,55; Yi+2 = -2,9; Zi+2 = 3,45
 
-![Pasted image 20260908141915](<../Imagenes/Pasted image 20260908141915.png>)
+![Pasted image 20260908141915](<Imagenes/Pasted image 20260908141915.png>)
 
 ```python
 error = 0.01
